@@ -1,0 +1,9 @@
+{
+    "makefile.launchConfigurations": [
+        {
+            "cwd": "c:\\Users\\user\\Documents\\stm32project\\CubeDeneme\\build",
+            "binaryPath": "c:\\Users\\user\\Documents\\stm32project\\CubeDeneme\\build\\CubeDeneme.elf",
+            "binaryArgs": []
+        }
+    ]
+}
